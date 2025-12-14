@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width>, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<style>
+        label{
+            margin-left: 400px;
+            width:200px;
+            display:inline-block;
+        }
+        #form{
+            border-radius: -20px;
+            margin: 55px;
+            padding: 48px;
+
+        }
+</style>
+<link rel="stylesheet" href="registerform.css">
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <img src=https://img.freepik.com/premium-vector/find-job-logo-template-design_20029-959.jpg?semt=ais_hybrid&w=740&q=80 height="120px" width="120px">  
+    <a class="navbar-brand" href="#">Venus</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="web.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Forms</a>
+        </li>
+        
+        
+      </ul>
+            <i class="fa-solid fa-moon"></i>&nbsp;&nbsp;
+            <a href="sign in.html"><button type="button" class="btn btn-outline-primary">sign in</button>&nbsp;&nbsp;</a>
+      <a href="signup.html"><button type="button" class="btn btn-primary btn-sm">sign up</button></a>
+      <form class="d-flex" role="search">
+  
+        <input style="min-height: 40px;min-width: 201px;"class ="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+        <h1 style="color:black; text-align: center;">STUDENT REGISTRATION FORM</h1>
+    <form id="form">
+        <label>ROLL NUMBER</label>
+        <input type="number" id="ROLL NUMBER:"><br>
+        <label>STUDENT NAME</label>
+        <input type="text" id="first name">
+        <br>
+      
+        <label>FATHER NAME</label>
+        <input type="text" id="name"><br>
+        <label>DATE OF BIRTH</label>
+        <input type="date" id="date"><br>
+        
+        <label>MOBILE NUMBER</label>
+        <input type="number" id="number"><br>
+        
+        <label>EMAIL ID</label>
+        <input type="email" id="email"><br>
+        <label>Password</label>
+        <input type="password" id="password"><br>
+        
+        <label>Gender</label>
+        <select>
+            <option value="MALE">MALE</option>
+            <option value="FEMALE">FEMALE</option>
+        </select><br>
+        
+        <label>DEPARTMENT</label>
+        <input type="button" id="DEPARTMENT">AI&DS
+        <input type="checkbox" id="DEPARTMENT">MECH
+        <input type="radio" id="DEPARTMENT">EEE<br>
+        <label>COURSE</label>
+        <select>
+            <option value="AI&DS">AI&DS</option>
+            <option value="MECH">MECH</option>
+            <option value="EEE">EEE</option>
+        </select><br>
+        <label>STUDENT PHOTO</label>
+        <input type="file" id="file"><br>
+        <label>CITY</label>
+        <input type="text" id="text"><br>
+        <label>ADDRESS</label>
+        <textarea></textarea><br>
+        
+        <br>
+        <center>
+        <button type="submit">SUBMIT</button>
+        </center>
+    </form>  
+  
+
+
+
+    <!-- Footer -->
+<footer class="bg-dark text-light pt-5 pb-4">
+  <div class="container">
+    <div class="row">
+
+      <!-- Brand / About -->
+      <div class="col-md-4 mb-4">
+        <h5 class="text-uppercase fw-bold">Jupyter Company</h5>
+        <p class="small">
+          Building a modern technology with new features.
+        </p>
+      </div>
+
+      <!-- Links -->
+      <div class="col-md-4 mb-4">
+        <h5 class="text-uppercase fw-bold">Random clicks</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="#" class="text-light text-decoration-none">About</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Services</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Social -->
+      <div class="col-md-4 mb-4">
+        <h5 class="text-uppercase fw-bold">Follow Us</h5>
+        <a href="#" class="text-light me-3">
+          <i class="bi bi-facebook"></i>
+        </a>
+        <a href="#" class="text-light me-3">
+          <i class="bi bi-twitter"></i>
+        </a>
+        <a href="#" class="text-light me-3">
+          <i class="bi bi-instagram"></i>
+        </a>
+      </div>
+
+    </div>
+
+    <hr class="border-secondary">
+
+    <!-- Copyright -->
+    <div class="text-center small">
+      © 2025 Your Company. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+      </body>
+</html>
